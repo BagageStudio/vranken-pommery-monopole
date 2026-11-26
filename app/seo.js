@@ -1,5 +1,5 @@
-const TITLE_PREFIX = 'Vranken-Pommery E-shop • ';
-const DEFAULT_TITLE = 'Vranken-Pommery E-shop';
+const TITLE_PREFIX = 'Maison Pommery & Associés E-shop • ';
+const DEFAULT_TITLE = 'Maison Pommery & Associés E-shop';
 
 const handleSeo = ({ route, seo, lang }) => {
     const head = { meta: [] };
